@@ -31,6 +31,3 @@ Email-Automation-Workflow
 - Academic notifications
 - Automated reminders
 - Workflow alerts
-
-## 👩‍💻 Author
-**Snehitha Chintham**
